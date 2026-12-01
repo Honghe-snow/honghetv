@@ -92,6 +92,15 @@
             "quickSearch": 1,
             "filterable": 1
         },
+{
+            "key": "初忆聚合",
+            "name":"🌹初忆聚合.py",
+            "type": 3,
+            "api": "https://wget.la/https://github.com/yhqmlt765/yhqmlt765.github.io/blob/refs%2Fheads%2Fmain/py%2Fcy.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
 		{
             "key": "搜剧AI",
             "name": "🐬搜剧AI.py[追剧]",
