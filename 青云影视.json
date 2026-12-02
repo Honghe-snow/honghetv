@@ -84,6 +84,13 @@
             "filterable": 1
         },
 {
+      "key": "影探",
+      "name": " 🌹┃影探┃影视",
+      "type": 3,
+      "api": "https://d.kstore.space/download/5474/4k/lib/drpy2.min.js",
+      "ext": "https://d.kstore.space/download/5474/4k/lib/影探.js"
+    },
+{
             "key": "红荷汽水🥤音乐",
             "name":"🌹汽水.py",
             "type": 3,
