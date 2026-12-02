@@ -91,13 +91,10 @@
       "ext": "https://d.kstore.space/download/5474/4k/lib/影探.js"
     },
 {
-            "key": "红荷汽水🥤音乐",
-            "name":"🌹汽水.py",
+            "key": "影探TV",
+            "name": "红荷.js",
             "type": 3,
-            "api": "https://raw.githubusercontent.com/Honghe-snow/honghetv/refs/heads/main/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90.py",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
+            "api": "https://wget.la/https://github.com/yygtgf/WADWQCQ/blob/refs%2Fheads%2Fmain/18-main%2Fjs%2F%E5%BD%B1%E6%8E%A2.js"
         },
 {
             "key": "初忆聚合",
