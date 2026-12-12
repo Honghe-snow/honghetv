@@ -111,6 +111,17 @@
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/绅士影视.py"
     },
+{
+  "key": "新剧吧get",
+  "name": "新剧吧ᵍᵉᵗ",
+  "type": 3,
+  "api": "./Get.js",
+  "ext": {
+    "host": "https://appto2-1316376600.cos.ap-beijing.myqcloud.com/appto.txt",
+    "key": "685bf108bc47b67d",
+     "ua":"okhttp/3.14.9"
+  }
+},
 		{
             "key": "搜剧AI",
             "name": "🐬搜剧AI.py[追剧]",
