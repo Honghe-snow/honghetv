@@ -105,16 +105,12 @@
             "quickSearch": 1,
             "filterable": 1
         },
-{ 
-            "key": "🦋 绅士影视.py", 
-            "name": "🦋 🦋 绅士影视.py｜影视", 
-            "type": 3, 
-            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jie20091116/cat/refs/heads/main/TVBOX/PY/PYhudie/🦋 绅士影视.py", 
-            "ext": "", 
-            "searchable": 1, 
-            "quickSearch": 1, 
-            "category": "影视" 
-        },
+{
+      "key": "绅士影视.py",
+      "name": "💥绅士影视💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/绅士影视.py"
+    },
 		{
             "key": "搜剧AI",
             "name": "🐬搜剧AI.py[追剧]",
