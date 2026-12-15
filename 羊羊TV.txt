@@ -176,3 +176,16 @@ Mnews,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 龙华卡通,https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
 龙华日韩,https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
 龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+卫视4k,#genre#
+湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视4K,http://go.bkpcp.top/mg/dfws
+浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视4K,http://go.bkpcp.top/mg/zjws
+湖南卫视4K,http://go.bkpcp.top/mg/hunws
+苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
+苏州修复4K,http://106.53.99.30/tv/api.php?id=sztv4k
+河北电视4K,http://106.53.99.30/tv/api.php?id=hebtv4k
+广州南国都市4K,http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
+TVB plus备,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
